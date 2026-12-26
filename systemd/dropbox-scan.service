@@ -1,0 +1,8 @@
+[Unit]
+Description=Pentest drop-box periodic nmap scan
+
+[Service]
+Type=oneshot
+WorkingDirectory=__PROJECT_DIR__/orchestrator
+ExecStart=__VENV_PY__ scanner.py
+User=root

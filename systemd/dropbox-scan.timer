@@ -1,0 +1,10 @@
+[Unit]
+Description=Run the drop-box scan periodically
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=15min
+Unit=dropbox-scan.service
+
+[Install]
+WantedBy=timers.target
