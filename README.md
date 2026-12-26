@@ -8,6 +8,17 @@ only *you* can reach.
 **Only ever deploy this on networks/machines you own or have written
 permission to test.**
 
+## Screenshots
+
+| Dashboard (mobile) | Dashboard (desktop) |
+|---|---|
+| ![Dashboard mobile view](docs/images/dashboard_mobile.png) | ![Dashboard desktop view](docs/images/dashboard_desktop.webp) |
+
+| The board | Powered on | Connected to a laptop |
+|---|---|---|
+| ![Raspberry Pi Zero W board](docs/images/board_bare.webp) | ![Board powered on](docs/images/board_powered.webp) | ![Board connected via USB reader](docs/images/board_connected.webp) |
+
+
 ## How it's laid out
 
 ```
